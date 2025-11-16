@@ -1,4 +1,4 @@
-package com.example.ingenieriadesoftwaretpb;
+package org.udesa.tpb;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
